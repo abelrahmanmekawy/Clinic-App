@@ -1,0 +1,35 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:background="@color/white">
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/line"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="64dp" android:orientation="horizontal">
+    <LinearLayout android:id="@+id/nav_home" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true"
+        android:background="?android:attr/selectableItemBackground">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_home" android:contentDescription="Home"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Home" android:textColor="@color/teal" android:textSize="11sp" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/nav_book" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true"
+        android:background="?android:attr/selectableItemBackground">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_book" android:contentDescription="Book"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Book" android:textColor="@color/muted" android:textSize="11sp" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/nav_doctors" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true"
+        android:background="?android:attr/selectableItemBackground">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_doctors" android:contentDescription="Doctors"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Doctors" android:textColor="@color/muted" android:textSize="11sp" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/nav_records" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true"
+        android:background="?android:attr/selectableItemBackground">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_records" android:contentDescription="Records"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Records" android:textColor="@color/muted" android:textSize="11sp" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/nav_sos" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:orientation="vertical" android:gravity="center" android:clickable="true" android:focusable="true"
+        android:background="?android:attr/selectableItemBackground">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_nav_sos" android:contentDescription="SOS"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SOS" android:textColor="@color/red" android:textSize="11sp" android:layout_marginTop="2dp"/>
+    </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

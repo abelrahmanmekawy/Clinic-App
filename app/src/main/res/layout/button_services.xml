@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="18dp" android:background="@drawable/card_white" android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+    <TextView android:layout_width="52dp" android:layout_height="52dp" android:gravity="center" android:text="＋" android:textSize="28sp" android:textColor="@color/teal" android:background="@drawable/icon_circle_mint"/>
+    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:layout_marginStart="14dp" android:text="Additional services" android:textColor="@color/teal_dark" android:textSize="20sp" android:textStyle="bold"/>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="›" android:textColor="@color/teal" android:textSize="28sp"/>
+</LinearLayout>

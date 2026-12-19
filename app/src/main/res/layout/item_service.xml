@@ -1,0 +1,7 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:padding="10dp" android:layout_marginBottom="10dp" android:background="@drawable/card_service">
+    <ImageView android:id="@+id/service_image" android:layout_width="84dp" android:layout_height="84dp" android:scaleType="centerCrop" android:background="@drawable/card_white" android:clipToOutline="true" android:contentDescription="Service image"/>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="14dp">
+        <TextView android:id="@+id/service_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/teal_dark" android:textSize="18sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/service_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/teal" android:textSize="16sp" android:textStyle="bold" android:layout_marginTop="4dp"/>
+    </LinearLayout>
+</LinearLayout>

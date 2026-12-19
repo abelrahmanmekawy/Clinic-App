@@ -1,0 +1,10 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp" android:background="@drawable/card_background_dialog">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="4dp">
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Additional services" android:textColor="@color/teal_dark" android:textSize="22sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/services_close" android:layout_width="40dp" android:layout_height="40dp" android:gravity="center" android:text="✕" android:textSize="20sp" android:textColor="@color/teal" android:clickable="true" android:focusable="true" android:background="@drawable/icon_circle_mint" android:contentDescription="Close"/>
+    </LinearLayout>
+    <TextView android:id="@+id/services_source" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12dp" android:textColor="@color/muted" android:textSize="13sp"/>
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:id="@+id/services_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+    </ScrollView>
+</LinearLayout>

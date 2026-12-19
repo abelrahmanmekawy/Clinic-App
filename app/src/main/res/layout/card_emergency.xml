@@ -1,0 +1,5 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="18dp" android:background="@drawable/card_rose" android:clickable="true" android:focusable="true" android:foreground="?android:attr/selectableItemBackground">
+ <TextView android:layout_width="62dp" android:layout_height="62dp" android:gravity="center" android:text="☎" android:textSize="31sp" android:textColor="@color/red" android:background="@drawable/card_white"/>
+ <View android:layout_width="1dp" android:layout_height="0dp" android:layout_weight="1"/>
+ <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Emergency\ncall" android:textColor="@color/red" android:textSize="22sp" android:textStyle="bold"/>
+</LinearLayout>
